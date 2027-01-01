@@ -114,15 +114,15 @@ package_gxde-desktop-extras() {
   # Covers the optional AUR packages.  The files of gxde-dtk5widget-dev-git are
   # part of gxde-dtkwidget; gxde-dtk2widget-dev-git (dtkwidget2-dev)
   # conflicts with gxde-dtkwidget and is left out.
-  depends=('gxde-dtkwidget' 'spark-webapp-runtime' 'gxde-voice-recorder' 'gxde-deepin-system-monitor'
+  depends=('gxde-dtkwidget' 'gxde-voice-recorder' 'gxde-deepin-system-monitor'
            'gxde-system-assistant' 'gxde-deepin-screen-recorder' 'gxde-deepin-compressor'
            'deepin-reader' 'gxde-picker' 'gxde-ocr' 'gxde-music' 'gxde-deepin-log-viewer'
            'liblogviewerplugin' 'gxde-image-viewer' 'gxde-hardware-viewer'
            'gxde-font-installer' 'libgxde-font-installer' 'gxde-filetransfer' 'gxde-editor'
-           'gxde-downloader' 'gxde-dlna-caster' 'gxdm' 'gxdm-emergency-mode' 'gxde-dict'
+           'gxde-dlna-caster' 'gxdm' 'gxdm-emergency-mode' 'gxde-dict'
            'deepin-clone' 'gxde-deepin-camera' 'gxde-calendar' 'gxde-deepin-calculator'
            'gxde-boot-maker' 'flakewm' 'flakewm-client' 'gxde-flake-session'
-           'dde-clipboard')
+           'gxde-clipboard')
   _license
 }
 
