@@ -86,8 +86,8 @@ package_gxde-core() {
            'transhell' 'garma' 'gxde-app-installer' 'gxde-app-upgrader'
            'gxde-app-uninstaller' 'gxde-shell-tools' 'gxde-sound-theme' 'gxde-polkit-agent'
            'dpa-ext-gnomekeyring' 'gxde-installer-timezones' 'gxde-deepin-daemon' 'gxde-daemon'
-           'startgxde' 'gxde-deepin-menu' 'gxde-sni-server' 'gxde-dock'
-           'gxde-dock-onboard-plugin' 'gxde-globalmenu-service' 'gxde-wayland-gtk-menu'
+           'startgxde' 'gxde-deepin-menu' 'gxde-sni-server' 'gxde-dock-neo'
+           'gxde-globalmenu-service' 'gxde-wayland-gtk-menu'
            'gxde-top-panel-plugins' 'dde-top-panel-plugins' 'gxde-top-panel'
            'gxde-control-center' 'gxde-launcher' 'gxde-session-ui' 'zipu'
            'gxde-shell-compressor' 'gxde-compressor' 'rofd' 'librofd-ffi'
@@ -122,7 +122,7 @@ package_gxde-desktop-extras() {
            'gxde-downloader' 'gxde-dlna-caster' 'gxdm' 'gxdm-emergency-mode' 'gxde-dict'
            'deepin-clone' 'gxde-deepin-camera' 'gxde-calendar' 'gxde-deepin-calculator'
            'gxde-boot-maker' 'flakewm' 'flakewm-client' 'gxde-flake-session'
-           'dde-clipboard')
+           'gxde-clipboard')
   _license
 }
 
